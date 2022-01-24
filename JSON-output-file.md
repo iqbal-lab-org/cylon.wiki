@@ -22,7 +22,15 @@ This contains high level information on the run. It looks like this:
     "start_time": "2021-12-13T10:54:21",
     "successful_amplicons": 97,
     "total_amplicons": 98,
-    "version": "0.1.0"
+    "version": "0.1.0",
+    "consensus_length": 30000,
+    "consensus_N_count": 42,
+    "amplicon_success": {
+        "amplicon1": true,
+        "amplicon2": false,
+        "amplicon3": true,
+        ... etc for each amplicon ...
+    } 
 }
 ```
 Most of the contents should be self-explanatory.  Here is an explanation
